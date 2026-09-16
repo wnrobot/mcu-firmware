@@ -1,0 +1,11 @@
+# Keil 构建产物
+projects/*/Objects/
+projects/*/Listings/
+projects/*/DebugConfig/
+*.uvoptx
+*.uvguix.*
+*.build_log.htm
+
+# Python
+__pycache__/
+*.pyc
